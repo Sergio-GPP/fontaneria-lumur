@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sergio-gpp.github.io/fontaneria-lumur/sitemap.xml
