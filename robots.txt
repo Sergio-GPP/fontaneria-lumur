@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sergiogp.com/fontaneria-lumur/sitemap.xml
+Sitemap: https://fontanerialumur.es/sitemap.xml
